@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mortgage Risk Analytics Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <h2>Mortgage Risk AI</h2>
+      <a href="../README.md">View Repo</a>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">Financial Services AI Demo</p>
+      <h1>Mortgage Risk Analytics Platform</h1>
+      <p>Production-style ML system for delinquency prediction, risk scoring, portfolio monitoring, and executive decision support.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#dashboard">View Dashboard</a>
+        <a class="btn secondary" href="#architecture">Architecture</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="cards" id="dashboard">
+      <div class="card"><span>Total Loans</span><strong>2,500</strong><p>Synthetic mortgage portfolio</p></div>
+      <div class="card"><span>High Risk</span><strong>18%</strong><p>Accounts requiring outreach</p></div>
+      <div class="card"><span>Model AUC</span><strong>0.82</strong><p>Sample benchmark metric</p></div>
+      <div class="card"><span>API Latency</span><strong>&lt;100ms</strong><p>Local scoring simulation</p></div>
+    </section>
+
+    <section class="panel">
+      <div>
+        <p class="eyebrow">Risk Insights</p>
+        <h2>Portfolio Risk Distribution</h2>
+        <p>This sample dashboard shows how servicing teams can monitor borrower risk and prioritize proactive engagement.</p>
+      </div>
+      <div class="bars">
+        <div><span>Low Risk</span><div class="bar"><i style="width:58%"></i></div></div>
+        <div><span>Medium Risk</span><div class="bar"><i style="width:24%"></i></div></div>
+        <div><span>High Risk</span><div class="bar"><i style="width:18%"></i></div></div>
+      </div>
+    </section>
+
+    <section class="grid" id="architecture">
+      <div class="feature"><h3>Data Engineering</h3><p>Ingest borrower, loan, payment, and macro-economic style data into a curated analytical layer.</p></div>
+      <div class="feature"><h3>Feature Engineering</h3><p>Create stress indexes, income ratios, and loan performance signals for model training.</p></div>
+      <div class="feature"><h3>ML Risk Model</h3><p>Train a Random Forest classifier to estimate delinquency risk probability.</p></div>
+      <div class="feature"><h3>FastAPI Service</h3><p>Expose real-time risk scoring through a clean REST API with Swagger docs.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by Sanjay Chandamala • Synthetic data only • Portfolio demo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
